@@ -11,6 +11,7 @@ Public portfolio for independent research in nonlinear dynamics, memory and cogn
 - `index.html` — responsive, static portfolio site; no build dependencies.
 - `assets/fdr-terrain.png` — FDR v0.5 conceptual simulation terrain; source: [FDR repository](https://github.com/Hashirigaki/fdr-conceptual-simulation).
 - `assets/fdr-standard.png` — FDR v0.5 standard final panels; source: [FDR repository](https://github.com/Hashirigaki/fdr-conceptual-simulation).
+- `assets/collective-sweep.png` — archived oscillator numerical measurements; source: [Collective Misalignment repository](https://github.com/Hashirigaki/collective-misalignment-dynamics).
 
 This website links only to publicly released research artifacts. The projects have different verification scopes; see each repository for methods, results, limitations and licensing. The portfolio does not imply formal institutional affiliation.
 
